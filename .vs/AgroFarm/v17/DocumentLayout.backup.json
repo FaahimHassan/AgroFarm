@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\AgroFarm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|d:\\c#\\agrofarm\\agrofarm\\formsellproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formsellproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formsellproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formsellproducts.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formproductinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formproductinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formproductinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formproductinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formsellproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formsellproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formsalesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formsalesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formmanageusers.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formmanageusers.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formmanageusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|D:\\c#\\AgroFarm\\agrofarm\\formcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C2AABFC3-4761-4DD0-AA90-2B55018961CC}|AgroFarm\\AgroFarm.csproj|solutionrelative:agrofarm\\formcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormProductInfo.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormProductInfo.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormProductInfo.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormProductInfo.cs",
+              "RelativeToolTip": "AgroFarm\\FormProductInfo.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T09:15:50.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormProductInfo.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormProductInfo.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormProductInfo.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormProductInfo.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormProductInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T09:13:35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSellProducts.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormSellProducts.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.cs",
+              "RelativeToolTip": "AgroFarm\\FormSellProducts.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAkwNIBAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:01:38.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormManageUsers.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormManageUsers.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.cs",
+              "RelativeToolTip": "AgroFarm\\FormManageUsers.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAuwP0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:49:02.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormManageUsers.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.Designer.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormManageUsers.Designer.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.Designer.cs",
+              "RelativeToolTip": "AgroFarm\\FormManageUsers.Designer.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAAAHIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:48:43.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSellProducts.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.Designer.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormSellProducts.Designer.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.Designer.cs",
+              "RelativeToolTip": "AgroFarm\\FormSellProducts.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:48:21.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\Program.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\Program.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\Program.cs",
+              "RelativeToolTip": "AgroFarm\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:12.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSellProducts.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormSellProducts.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormSellProducts.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormSellProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:10.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormSalesReport.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormSalesReport.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormSalesReport.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormSalesReport.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormSalesReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:07.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormManageUsers.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormManageUsers.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormManageUsers.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormManageUsers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:05.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormManager.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormManager.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormManager.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormManager.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormManager.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:02.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormCustomer.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormCustomer.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormCustomer.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormCustomer.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:45:01.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\FormAdmin.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\FormAdmin.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\FormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:44:58.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\AgroFarm\\AgroFarm\\Form1.cs",
+              "RelativeDocumentMoniker": "AgroFarm\\Form1.cs",
+              "ToolTip": "D:\\c#\\AgroFarm\\AgroFarm\\Form1.cs [Design]",
+              "RelativeToolTip": "AgroFarm\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:44:56.415Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
